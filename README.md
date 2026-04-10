@@ -1,22 +1,34 @@
-# Karate API Automation Suite
+# 🚀 ReqRes API Automation - Karate Framework - Submission QA Engineer in MIFX
 
-This project contains API automation tests using the **Karate Framework**. It is optimized for **Apple Silicon (M1-M5)** and **Java 21+**.
+**Name:** Raihan Naiwan
+**Target API:** [ReqRes.in](https://reqres.in/)
 
-## 🚀 Getting Started
+## Automate Result
+Automate Result Video can be found on this link https://drive.google.com/file/d/15HHer6rILtXsI1H3aQPQBsDMwlflN1YG/view?usp=sharing
+## Overview
+This project is automated API testing for QA Engineer position at MIFX
+The framework is built using Karate DSL, since i have experience using it at Traveloka
 
-### Prerequisites
-* **Java 21** or higher.
-* **IntelliJ IDEA** (Recommended).
-* The included `karate.jar` (v1.5.0).
+## Technology Stack
+* **Testing Framework:** Karate DSL (v1.4.1) & JUnit 5 & Java 17
 
-### Project Structure
-* `src/test/java`: Contains all `.feature` files and test logic.
-* `karate.jar`: The standalone executable for the Karate engine.
-* `target/karate-reports`: Location of the generated HTML test reports.
+## Framework Architecture
+This project is designed to test maintainablity and reusibility since im using API calls are separated from the actual test assertions, allowing endpoints to be reused across multiple test scenarios without duplicating code.
 
-## 🛠️ How to Run Tests
+## Execution Guide (Running via Terminal)
+1. Clone this repository and navigate to the project root directory.
+2. Ensure your terminal is utilizing Java 17
+3. Execute the test suite using Maven with command "mvn clean test"
 
-### Using Terminal
-To run a specific feature file, use the following command:
-```bash
-java -jar karate.jar src/test/java/simple.feature
+## Test Reporting
+1. Once the tests complete, you can navigate to: target/karate-reports/ to see the report
+
+```Directory
+src/test/java/
+├── test/
+│   ├── UsersTest.java                 # Maven JUnit test runner engine
+│   ├── user.feature                   # Main test scenarios & assertions
+│   └── karate-config.js               # Global configuration 
+└── steps/
+    └── get-users-endpoint.feature     # Reusable API request configurations
+
