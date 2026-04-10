@@ -23,6 +23,12 @@ This project is designed to test maintainablity and reusibility since im using A
 ## Test Reporting
 1. Once the tests complete, you can navigate to: target/karate-reports/ to see the report
 
+## Assessment Portfolio
+This repository is part of a 3-part submission for the MIFX QA Engineer role. You can view the other projects here:
+* [UI Automation (Playwright) ↗](https://github.com/raihanrnw/raihan-mifx-ui-automation)
+* [API Automation (Karate) ↗](https://github.com/raihanrnw/raihan-mifx-api-automation)
+* [API Data Extraction Utility (Pyhton) ↗](https://github.com/raihanrnw/raihan-mifx-data-extraction)
+  
 ```Directory
 src/test/java/
 ├── test/
@@ -31,4 +37,6 @@ src/test/java/
 │   └── karate-config.js               # Global configuration 
 └── steps/
     └── get-users-endpoint.feature     # Reusable API request configurations
+
+
 
